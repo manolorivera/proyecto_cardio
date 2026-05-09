@@ -51,3 +51,22 @@ a otros colaboradores.
 
     - Rama visualizaciones: boxplot de colesterol agregado.
     - Rama estadisticas: resumen por grupo de edad agregado.
+
+## Historial final del proyecto
+PS E:\Cursos\GitGitHubDataSciense\ProyectoGIT\proyecto_cardio> git log --oneline --graph                                
+*   d22e366 (HEAD -> main) merge: integrar visualizaciones y estadisticas en main
+|\  
+| * f4324b1 (feature/estadisticas) docs: registrar cambio en README rama estadisticas
+| * 82e44da feat: agregar resumen estadistico por grupo de edad
+* | 2bbc59f (feature/visualizaciones) docs: registrar cambio en README rama visualizaciones
+* | 5f04f9f feat: agregar boxplot de colesterol por condicion
+|/  
+* f241986 docs: documentar correccion de historial en README
+* d9efdd5 docs: agregar resultado clave del EDA en README
+* 96aec52 docs: registrar historial de fase 1 en README
+* 0d6a31c feat: analisis exploratorio con tres visualizaciones
+* d1817d3 feat: limpieza de valores invalidos y duplicados
+* e4c7f40 feat: inspeccion inicial del dataset
+* 21b0dfe feat: cargar dataset cardiovascular desde UCI
+* 3c6fa61 chore: agregar notebook principal del pipeline
+* 08a8294 chore: inicializar estructura del proyecto
